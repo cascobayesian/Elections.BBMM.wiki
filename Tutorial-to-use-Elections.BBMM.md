@@ -15,7 +15,7 @@ Suppose there are $Q$ questions, then each question has two columns: one for the
 
 At the end of the organization process there are $N+1$ rows -- the header and the N districts (so here that's 13 rows) and $2\cdot Q+1$ columns. As a visual aid, for the Portland this looks like:
 
-![Portland, Maine data](https://www.dropbox.com/scl/fi/rn7a5hyt0hecn1k8h9nn8/portland_data.png?rlkey=7v1t0apjg932y8605d012a5ft&dl=0)
+![Portland, Maine data](https://www.dropbox.com/scl/fi/rn7a5hyt0hecn1k8h9nn8/portland_data.png)
 
 
 #### Missing values
